@@ -1,0 +1,5 @@
+{
+  "name": "TicketMaster Template Designer",
+  "description": "A visual ticket template designer for the Go FastAPI ticketing system. Create, upload, preview, and export dynamic HTML/Tailwind templates.",
+  "requestFramePermissions": []
+}
